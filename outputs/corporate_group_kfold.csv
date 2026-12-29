@@ -1,0 +1,11 @@
+model,cv_scheme,oof_rmse,oof_mae,oof_r2,oof_ead_rmse
+FractionalLogit,Obligor_StratifiedGroupKFold,0.2249,0.1691,0.6207,0.231
+FractionalLogit,Naive_KFold,0.2251,0.1692,0.62,0.2308
+TwoStageHurdle,Obligor_StratifiedGroupKFold,0.2247,0.1692,0.6214,0.231
+TwoStageHurdle,Naive_KFold,0.225,0.1693,0.6203,0.2311
+ZOIB,Obligor_StratifiedGroupKFold,0.2248,0.1694,0.6208,0.2309
+ZOIB,Naive_KFold,0.225,0.1694,0.6202,0.231
+LightGBM,Obligor_StratifiedGroupKFold,0.2402,0.179,0.5672,0.2479
+LightGBM,Naive_KFold,0.237,0.1766,0.5787,0.2422
+XGBoost,Obligor_StratifiedGroupKFold,0.2336,0.1759,0.5907,0.2414
+XGBoost,Naive_KFold,0.2316,0.1739,0.5976,0.2384

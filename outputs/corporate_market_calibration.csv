@@ -1,0 +1,3 @@
+method,rmse,mae,bias_all,bias_normal,bias_downturn
+Raw_30d_Market_LGD,0.1369,0.1017,0.0155,0.0204,0.0081
+Calibrated_Market_to_Workout_GLM,0.1292,0.0997,0.0006,0.0005,0.0007
